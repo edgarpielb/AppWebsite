@@ -114,7 +114,7 @@
 .sq-card .squishy.tilt-l { transform: rotate(-10deg); }
 .sq-card .squishy.tilt-r { transform: rotate(10deg); }
 .sq-card-wide { grid-column: 1 / -1; }
-.sq-games { list-style: none; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+.sq-games { list-style: none; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
 .sq-games li { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; text-align: center; font-family: var(--heading); font-weight: 600; font-size: 1rem; line-height: 1.15; }
 .sq-games img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 50%; border: 0.1875rem solid var(--ink); box-shadow: 0 0.5rem 1.25rem rgba(61,46,33,.15); background: #fff; }
 
@@ -150,7 +150,7 @@
 /* --- Responsive --- */
 @media (max-width: 1100px) {
     .sq-hero h1 { font-size: 4rem; }
-    .sq-games { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .sq-games { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 @media (max-width: 1000px) {
     .sq-hero { grid-template-columns: 1fr; gap: 2rem; padding: 2.75rem 2.25rem 5rem; }
@@ -177,7 +177,7 @@
     .sq-card p { font-size: 1rem; margin-right: 3rem; }
     .sq-card .squishy { width: 5rem; top: -1.25rem; right: -0.25rem; }
     .sq-card-wide p { margin-right: 0; }
-    .sq-games { gap: 1rem 0.75rem; }
+    .sq-games { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem 0.75rem; }
     .sq-games li { font-size: 0.875rem; }
     .sq-grownups { grid-template-columns: 1fr; gap: 1rem; padding: 2rem 1.375rem; border-radius: 1.5rem; margin-top: 3rem; }
     .sq-grownups .bao { width: 9rem; }
